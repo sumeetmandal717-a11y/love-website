@@ -16,7 +16,7 @@ document.querySelector(".container").innerHTML = `
 
 <button onclick="chulbuliyaLetters()">💌 Chulbuliya's Love Letters</button>
 
-<button onclick="ourStory()">📖 Our Story</button>
+<button onclick="ourLongDistanceStory()">📖 Our Story</button>
 
 <button onclick="memories()">📸 Our Memories</button>
 
@@ -71,8 +71,13 @@ document.querySelector(".container").innerHTML = `
 
 <p>
 
-This is where you can tell the story
-of how you met.
+We met online and started as friends, never knowing where our journey would take us.
+
+Today, I can't imagine my life without you. Even though distance keeps us apart, you've become the most beautiful part of my life.
+
+You are the best thing that has happened to me this year, and every day with you makes me believe that our story is only just beginning.
+
+I love you more than words can ever express. ❤️🌻
 
 </p>
 
